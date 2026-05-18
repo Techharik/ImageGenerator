@@ -3,10 +3,17 @@
   "version": "1.0.0",
   "description": "",
   "main": "main.js",
+  "homepage": "./",
   "scripts": {
     "test": "echo \"Error: yes test specified\" && exit 1",
     "start": "electron .",
     "build": "electron-builder"
+  },
+  "build": {
+    "files": [
+      "build/**/*",
+      "main.js"
+    ]
   },
   "keywords": [],
   "author": "",

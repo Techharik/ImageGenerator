@@ -5,8 +5,7 @@ function createWindow() {
     width: 800,
     height: 600,
     frame: false,
-    transparent: false,
-    backgroundColor: "#fff",
+    transparent: true,
   });
   win.loadFile("index.html");
 }
