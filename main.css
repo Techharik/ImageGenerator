@@ -1,0 +1,193 @@
+/* Modern Desktop App Theme */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0f172a;
+    color: #f8fafc;
+    font-family: Inter, sans-serif;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* APP WINDOW */
+
+.app {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+
+    background: rgba(15, 23, 42, 0.95);
+
+    backdrop-filter: blur(20px);
+}
+
+/* CUSTOM TITLE BAR */
+
+.titlebar {
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 15px;
+
+    background: rgba(30, 41, 59, 0.8);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+    -webkit-app-region: drag;
+}
+
+.title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #e2e8f0;
+}
+
+/* WINDOW BUTTONS */
+
+.window-buttons {
+    display: flex;
+    gap: 10px;
+
+    -webkit-app-region: no-drag;
+}
+
+.window-btn {
+    width: 14px;
+    height: 14px;
+
+    border-radius: 50%;
+    border: none;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.window-btn:hover {
+    transform: scale(1.1);
+}
+
+.close {
+    background: #ef4444;
+}
+
+.minimize {
+    background: #f59e0b;
+}
+
+.maximize {
+    background: #22c55e;
+}
+
+/* MAIN CONTENT */
+
+.content {
+    flex: 1;
+
+    padding: 30px;
+
+    overflow-y: auto;
+}
+
+/* CARD */
+
+.card {
+    background: rgba(30, 41, 59, 0.8);
+
+    border: 1px solid rgba(255, 255, 255, 0.06);
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+
+    backdrop-filter: blur(12px);
+}
+
+/* TITLE */
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+p {
+    color: #94a3b8;
+    line-height: 1.6;
+}
+
+/* BUTTON */
+
+.button {
+    margin-top: 20px;
+
+    background: linear-gradient(135deg, #3b82f6, #6366f1);
+
+    border: none;
+
+    color: white;
+
+    padding: 12px 20px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: 0.25s;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.35);
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 220px;
+
+    background: rgba(15, 23, 42, 0.8);
+
+    border-right: 1px solid rgba(255, 255, 255, 0.06);
+
+    padding: 20px;
+}
+
+/* INPUT */
+
+.input {
+    width: 100%;
+
+    padding: 12px 14px;
+
+    border-radius: 12px;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    background: rgba(255, 255, 255, 0.04);
+
+    color: white;
+
+    outline: none;
+
+    transition: 0.2s;
+}
+
+.input:focus {
+    border-color: #3b82f6;
+
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
+}
